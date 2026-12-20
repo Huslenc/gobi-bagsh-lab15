@@ -1,5 +1,4 @@
 package mn.edu.must.sqat;
-
 /**
  * Лаб 15 — Энгийн тооны машин.
  *
@@ -17,9 +16,9 @@ public final class Calculator {
         return a - b;
     }
 
-    /** Хоёр тооны үржвэр. */
+    /** Хоёр тооны үржвэр. Overflow үед ArithmeticException шидэнэ. */
     public int multiply(int a, int b) {
-        return a * b;
+        return Math.multiplyExact(a, b);
     }
 
     /**
