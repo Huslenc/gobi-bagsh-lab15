@@ -90,4 +90,15 @@ class CalculatorTest {
     void divideZeroNumerator() {
         assertEquals(0, calc.divide(0, 5));
     }
+ @Test
+    @DisplayName("percentOf: энгийн тохиолдол")
+    void percentOfBasic() {
+        assertEquals(50.0, calc.percentOf(1, 2), 0.0001);
+    }
+
+    @Test
+    @DisplayName("percentOf: хуваагч 0 үед 0")
+    void percentOfZeroDivisorReturnsZero() {
+        assertEquals(0.0, calc.percentOf(5, 0), 0.0001);
+    }
 }
