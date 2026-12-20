@@ -32,8 +32,11 @@ public final class Calculator {
         }
         return a / b;
     }
-    public double Percent_Of(int a, int b) {
-        if (b == 0) return 0;
-        return a*100.0/b;
+    /** a ni b-iin hed huv ve. b == 0 uyed 0 butsaana. */
+    public double percentOf(int a, int b) {
+        if (b == 0) {
+            return 0;
+        }
+        return a * 100.0 / b;
     }
 }
